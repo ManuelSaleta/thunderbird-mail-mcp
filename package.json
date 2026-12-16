@@ -1,0 +1,13 @@
+{
+  "name": "thunderbird-mcp",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Zero-dependency Thunderbird MailExtension + Localhost WebSocket MCP Server for Antigravity",
+  "scripts": {
+    "build": "node build.mjs",
+    "daemon": "node bridge-daemon.mjs",
+    "mcp": "node mcp-server.mjs",
+    "test": "node test.mjs"
+  }
+}

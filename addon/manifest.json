@@ -1,0 +1,30 @@
+{
+  "manifest_version": 2,
+  "name": "Thunderbird MCP Bridge",
+  "description": "Localhost WebSocket bridge allowing Antigravity MCP tools to search, read, organize email threads, and open compose drafts.",
+  "version": "1.1.0",
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "antigravity-mcp-bridge@local",
+      "strict_min_version": "128.0"
+    }
+  },
+  "permissions": [
+    "accountsRead",
+    "accountsFolders",
+    "messagesRead",
+    "messagesMove",
+    "messagesUpdate",
+    "messagesTagsList",
+    "compose",
+    "compose.save",
+    "storage"
+  ],
+  "background": {
+    "scripts": [
+      "config.js",
+      "background.js"
+    ],
+    "persistent": true
+  }
+}
